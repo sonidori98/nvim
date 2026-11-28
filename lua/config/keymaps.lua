@@ -100,10 +100,10 @@ local function convert(base, fmt, title, replace)
 				local s = segs[i]
 				vim.api.nvim_buf_set_text(0, s.srow, s.scol, s.erow, s.ecol, { outs[i] })
 			end
-			vim.api.nvim_feedkeys(vim.keycode("<Esc>"), "nx", false)
 		else
 			vim.fn.setreg("+", table.concat(outs, "\n"))
 		end
+		vim.api.nvim_feedkeys(vim.keycode("<Esc>"), "nx", false)
 		vim.notify(table.concat(outs, "\n"), vim.log.levels.INFO, { title = title })
 	end
 end
