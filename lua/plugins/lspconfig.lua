@@ -68,6 +68,6 @@ return {
 		})
 
 		-- masonで入れていない(Nixで入れている)サーバー
-		vim.lsp.enable({ "clangd", "nixd" })
+		vim.lsp.enable({ "clangd", "nixd", "basedpyright" })
 	end,
 }

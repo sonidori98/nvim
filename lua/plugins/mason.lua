@@ -14,7 +14,6 @@ return {
 				"ts_ls",
 				"html",
 				"cssls",
-				"basedpyright",
 			},
 			automatic_enable = {
 				exclude = { "stylua" },
