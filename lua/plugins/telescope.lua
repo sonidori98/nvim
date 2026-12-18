@@ -13,6 +13,7 @@ return {
 		{ "<leader>fg", "<cmd>Telescope live_grep<cr>", desc = "Telescope live grep" },
 		{ "<leader>fb", "<cmd>Telescope buffers<cr>", desc = "Telescope buffers" },
 		{ "<leader>fh", "<cmd>Telescope help_tags<cr>", desc = "Telescope help tags" },
+		{ "<leader>fs", "<cmd>Telescope git_status<cr>", desc = "Telescope git status" },
 		{
 			"gd",
 			"<cmd>Telescope lsp_definitions<cr>",

@@ -36,6 +36,7 @@ return {
 			map("n", "<leader>hb", function()
 				gs.blame_line({ full = true })
 			end, { desc = "Blame line" })
+			map("n", "<leader>hd", gs.diffthis, { desc = "Diff this (index)" })
 		end,
 	},
 }
