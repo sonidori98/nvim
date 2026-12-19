@@ -14,6 +14,7 @@ return {
 				"ts_ls",
 				"html",
 				"cssls",
+				"vue_ls",
 			},
 			automatic_enable = {
 				exclude = { "stylua" },
@@ -25,7 +26,7 @@ return {
 		dependencies = { "mason-org/mason.nvim" },
 		event = "VimEnter",
 		opts = {
-			ensure_installed = { "stylua", "shfmt", "ruff", "prettier" },
+			ensure_installed = { "stylua", "shfmt", "ruff", "prettier", "oxfmt" },
 			integrations = {
 				["mason-lspconfig"] = false,
 				["mason-null-ls"] = false,
