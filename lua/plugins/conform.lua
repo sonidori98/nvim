@@ -36,6 +36,7 @@ return {
 			html = web,
 			css = web,
 			nix = { "nixfmt" },
+			fsharp = { "fantomas" },
 		},
 		formatters = {
 			oxfmt = {
